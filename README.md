@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I’m Issachar 👋
 
-<!--
-**Ewenla12/Ewenla12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate at Caleb University, Lagos, building backends with Go and PostgreSQL.
 
-Here are some ideas to get you started:
+## About me
+- National Diploma in Computer Engineering, Yaba College of Technology
+- Interested in full-stack engineering, FinTech and EdTech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+- **Backend:** Go, Fiber, REST APIs
+- **Databases:** PostgreSQL, MySQL
+- **Frontend:** JavaScript, React, HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+
+## Projects
+### Movie API
+A Go and PostgreSQL API to create, read, update and delete movies, with search and filtering, plus a frontend with drag-and-drop reordering.
+
+### Student Management API (in progress)
+A Go and PostgreSQL API with JWT authentication, admin roles and a course registration approval flow.
+
+## Experience
+- **Backend Intern, Cashwise Finance:** June to September 2026
+- **Intern, ntel:** MVNO research, July to September 2026
+- **Software Development Intern, Geek Circles:** September 2024 to August 2025
+
+## Contact
+ewenlaissachar@gmail.com, +2348141747251
